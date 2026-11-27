@@ -1,0 +1,7 @@
+﻿finding_id,image_id,car_id,visit_id,finding_category,description,severity,is_synthetic,requires_technician_validation
+VF0004,IMG0004,CAR00004,VIS000012,fissure_pare_chocs,Fissure visible sur le pare-chocs avant,a_evaluer,True,True
+VF0005,IMG0005,CAR00005,VIS000013,rayures_carrosserie,Rayures visibles sur un panneau de carrosserie,a_evaluer,True,True
+VF0006,IMG0006,CAR00006,VIS000018,bosse_carrosserie,Déformation et bosse sur la carrosserie,a_evaluer,True,True
+VF0007,IMG0007,CAR00007,VIS000022,fissure_pare_brise,Fissure visible sur le pare-brise,a_evaluer,True,True
+VF0008,IMG0008,CAR00008,VIS000025,usure_pneumatique,Usure visible de la bande de roulement du pneu,a_evaluer,True,True
+VF0009,IMG0009,CAR00009,VIS000029,corrosion_echappement,Corrosion visible sur un élément de la ligne d’échappement,a_evaluer,True,True

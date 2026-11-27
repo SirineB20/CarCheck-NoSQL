@@ -1,0 +1,47 @@
+services:
+  mongo:
+    image: mongo:7.0
+    container_name: carcheck-mongo
+    ports: ["27017:27017"]
+    volumes:
+      - mongo_data:/data/db
+      - ./data/mongodb:/seed/mongodb:ro
+    restart: unless-stopped
+
+  cassandra:
+    image: cassandra:4.1
+    container_name: carcheck-cassandra
+    ports: ["9042:9042"]
+    environment:
+      CASSANDRA_CLUSTER_NAME: CarCheckCluster
+      MAX_HEAP_SIZE: 512M
+      HEAP_NEWSIZE: 100M
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: carcheck-redis
+    ports: ["6379:6379"]
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  neo4j:
+    image: neo4j:5
+    container_name: carcheck-neo4j
+    ports: ["7474:7474", "7687:7687"]
+    environment:
+      NEO4J_AUTH: neo4j/carcheck12345
+    volumes:
+      - neo4j_data:/data
+      - ./data/neo4j/import:/var/lib/neo4j/import
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  cassandra_data:
+  redis_data:
+  neo4j_data:

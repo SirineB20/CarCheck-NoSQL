@@ -1,0 +1,74 @@
+[
+  {
+    "finding_id": "VF0004",
+    "image_id": "IMG0004",
+    "car_id": "CAR00004",
+    "visit_id": "VIS000012",
+    "finding_category": "fissure_pare_chocs",
+    "description": "Fissure visible sur le pare-chocs avant",
+    "severity": "a_evaluer",
+    "source_type": "image_gen_synthetic_demo",
+    "is_synthetic": true,
+    "requires_technician_validation": true
+  },
+  {
+    "finding_id": "VF0005",
+    "image_id": "IMG0005",
+    "car_id": "CAR00005",
+    "visit_id": "VIS000013",
+    "finding_category": "rayures_carrosserie",
+    "description": "Rayures visibles sur un panneau de carrosserie",
+    "severity": "a_evaluer",
+    "source_type": "image_gen_synthetic_demo",
+    "is_synthetic": true,
+    "requires_technician_validation": true
+  },
+  {
+    "finding_id": "VF0006",
+    "image_id": "IMG0006",
+    "car_id": "CAR00006",
+    "visit_id": "VIS000018",
+    "finding_category": "bosse_carrosserie",
+    "description": "Déformation et bosse sur la carrosserie",
+    "severity": "a_evaluer",
+    "source_type": "image_gen_synthetic_demo",
+    "is_synthetic": true,
+    "requires_technician_validation": true
+  },
+  {
+    "finding_id": "VF0007",
+    "image_id": "IMG0007",
+    "car_id": "CAR00007",
+    "visit_id": "VIS000022",
+    "finding_category": "fissure_pare_brise",
+    "description": "Fissure visible sur le pare-brise",
+    "severity": "a_evaluer",
+    "source_type": "image_gen_synthetic_demo",
+    "is_synthetic": true,
+    "requires_technician_validation": true
+  },
+  {
+    "finding_id": "VF0008",
+    "image_id": "IMG0008",
+    "car_id": "CAR00008",
+    "visit_id": "VIS000025",
+    "finding_category": "usure_pneumatique",
+    "description": "Usure visible de la bande de roulement du pneu",
+    "severity": "a_evaluer",
+    "source_type": "image_gen_synthetic_demo",
+    "is_synthetic": true,
+    "requires_technician_validation": true
+  },
+  {
+    "finding_id": "VF0009",
+    "image_id": "IMG0009",
+    "car_id": "CAR00009",
+    "visit_id": "VIS000029",
+    "finding_category": "corrosion_echappement",
+    "description": "Corrosion visible sur un élément de la ligne d’échappement",
+    "severity": "a_evaluer",
+    "source_type": "image_gen_synthetic_demo",
+    "is_synthetic": true,
+    "requires_technician_validation": true
+  }
+]

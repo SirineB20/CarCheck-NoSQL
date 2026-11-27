@@ -1,0 +1,98 @@
+[
+  {
+    "center_id": "CTR001",
+    "name": "Auto Test Tunis Centre",
+    "city": "Ben Arous",
+    "address": "36 Avenue Habib Bourguiba",
+    "phone": "+216 71 132 928",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR002",
+    "name": "Visite Technique Ariana",
+    "city": "Sfax",
+    "address": "85 Avenue du 14 Janvier",
+    "phone": "+216 79 884 116",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR003",
+    "name": "Centre Contrôle Sfax",
+    "city": "Monastir",
+    "address": "31 Avenue Habib Bourguiba",
+    "phone": "+216 71 203 708",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR004",
+    "name": "Auto Sécurité Sousse",
+    "city": "Bizerte",
+    "address": "5 Avenue du 14 Janvier",
+    "phone": "+216 79 788 820",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR005",
+    "name": "Centre Technique Ben Arous",
+    "city": "Kairouan",
+    "address": "112 Avenue de la République",
+    "phone": "+216 73 858 145",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR006",
+    "name": "Visite Technique Nabeul",
+    "city": "Médenine",
+    "address": "52 Avenue du 14 Janvier",
+    "phone": "+216 73 652 322",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR007",
+    "name": "Contrôle Monastir",
+    "city": "Tataouine",
+    "address": "97 Avenue de la République",
+    "phone": "+216 72 615 396",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR008",
+    "name": "Auto Test Bizerte",
+    "city": "Ariana",
+    "address": "30 Avenue de l Environnement",
+    "phone": "+216 79 712 891",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR009",
+    "name": "Centre Technique Gabès",
+    "city": "Manouba",
+    "address": "87 Avenue de l Environnement",
+    "phone": "+216 73 409 997",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR010",
+    "name": "Visite Technique Kairouan",
+    "city": "Sousse",
+    "address": "19 Avenue Habib Bourguiba",
+    "phone": "+216 76 407 381",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR011",
+    "name": "Contrôle Mahdia",
+    "city": "Nabeul",
+    "address": "8 Avenue Habib Bourguiba",
+    "phone": "+216 76 669 607",
+    "is_active": true
+  },
+  {
+    "center_id": "CTR012",
+    "name": "Auto Sécurité Manouba",
+    "city": "Gabès",
+    "address": "7 Avenue de l Environnement",
+    "phone": "+216 76 904 637",
+    "is_active": true
+  }
+]

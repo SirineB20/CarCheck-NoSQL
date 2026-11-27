@@ -1,0 +1,302 @@
+[
+  {
+    "garage_id": "GAR001",
+    "name": "Garage Central 01",
+    "city": "Mahdia",
+    "specialities": [
+      "electronique",
+      "carrosserie",
+      "pneumatiques"
+    ],
+    "average_rating": 3.7,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR002",
+    "name": "CarCare 02",
+    "city": "Nabeul",
+    "specialities": [
+      "pneumatiques",
+      "carrosserie",
+      "moteur"
+    ],
+    "average_rating": 4.7,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR003",
+    "name": "Moteur & Frein 03",
+    "city": "Tataouine",
+    "specialities": [
+      "freinage",
+      "suspension",
+      "electronique"
+    ],
+    "average_rating": 4.9,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR004",
+    "name": "Garage Moderne 04",
+    "city": "Monastir",
+    "specialities": [
+      "pneumatiques",
+      "moteur",
+      "carrosserie"
+    ],
+    "average_rating": 3.8,
+    "is_active": false
+  },
+  {
+    "garage_id": "GAR005",
+    "name": "Moteur & Frein 05",
+    "city": "Gafsa",
+    "specialities": [
+      "moteur",
+      "freinage",
+      "suspension"
+    ],
+    "average_rating": 4.5,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR006",
+    "name": "Expert Auto 06",
+    "city": "Monastir",
+    "specialities": [
+      "echappement",
+      "suspension",
+      "carrosserie"
+    ],
+    "average_rating": 3.3,
+    "is_active": false
+  },
+  {
+    "garage_id": "GAR007",
+    "name": "Garage du Lac 07",
+    "city": "Mahdia",
+    "specialities": [
+      "echappement",
+      "suspension",
+      "pneumatiques"
+    ],
+    "average_rating": 4.1,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR008",
+    "name": "Garage Central 08",
+    "city": "Sfax",
+    "specialities": [
+      "freinage",
+      "pneumatiques",
+      "echappement"
+    ],
+    "average_rating": 4.9,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR009",
+    "name": "Moteur & Frein 09",
+    "city": "Tataouine",
+    "specialities": [
+      "pneumatiques",
+      "echappement",
+      "suspension"
+    ],
+    "average_rating": 4.5,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR010",
+    "name": "MecaPro 10",
+    "city": "Bizerte",
+    "specialities": [
+      "moteur",
+      "carrosserie",
+      "electronique"
+    ],
+    "average_rating": 4.0,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR011",
+    "name": "Expert Auto 11",
+    "city": "Sfax",
+    "specialities": [
+      "moteur",
+      "suspension",
+      "electronique"
+    ],
+    "average_rating": 4.0,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR012",
+    "name": "Meca Expert 12",
+    "city": "Nabeul",
+    "specialities": [
+      "carrosserie",
+      "moteur",
+      "pneumatiques"
+    ],
+    "average_rating": 3.9,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR013",
+    "name": "Garage du Lac 13",
+    "city": "Gafsa",
+    "specialities": [
+      "pneumatiques",
+      "echappement",
+      "carrosserie"
+    ],
+    "average_rating": 3.2,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR014",
+    "name": "Garage du Lac 14",
+    "city": "Gabès",
+    "specialities": [
+      "echappement",
+      "electronique",
+      "moteur"
+    ],
+    "average_rating": 3.5,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR015",
+    "name": "Auto Diagnostic TN 15",
+    "city": "Gabès",
+    "specialities": [
+      "carrosserie",
+      "pneumatiques",
+      "electronique"
+    ],
+    "average_rating": 4.2,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR016",
+    "name": "Garage Central 16",
+    "city": "Sfax",
+    "specialities": [
+      "carrosserie",
+      "electronique",
+      "echappement"
+    ],
+    "average_rating": 4.0,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR017",
+    "name": "Garage Central 17",
+    "city": "Ben Arous",
+    "specialities": [
+      "pneumatiques",
+      "echappement",
+      "suspension"
+    ],
+    "average_rating": 4.1,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR018",
+    "name": "CarCare 18",
+    "city": "Kairouan",
+    "specialities": [
+      "freinage",
+      "suspension",
+      "carrosserie"
+    ],
+    "average_rating": 4.7,
+    "is_active": false
+  },
+  {
+    "garage_id": "GAR019",
+    "name": "Speedy Service 19",
+    "city": "Tunis",
+    "specialities": [
+      "carrosserie",
+      "freinage",
+      "electronique"
+    ],
+    "average_rating": 3.4,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR020",
+    "name": "Auto Service Plus 20",
+    "city": "Mahdia",
+    "specialities": [
+      "pneumatiques",
+      "freinage",
+      "carrosserie"
+    ],
+    "average_rating": 4.1,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR021",
+    "name": "Garage du Lac 21",
+    "city": "Kairouan",
+    "specialities": [
+      "echappement",
+      "suspension",
+      "electronique"
+    ],
+    "average_rating": 4.4,
+    "is_active": false
+  },
+  {
+    "garage_id": "GAR022",
+    "name": "CarCare 22",
+    "city": "Bizerte",
+    "specialities": [
+      "electronique",
+      "freinage",
+      "echappement"
+    ],
+    "average_rating": 4.2,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR023",
+    "name": "Expert Auto 23",
+    "city": "Tunis",
+    "specialities": [
+      "suspension",
+      "echappement",
+      "electronique"
+    ],
+    "average_rating": 4.7,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR024",
+    "name": "Auto Service Plus 24",
+    "city": "Tataouine",
+    "specialities": [
+      "freinage",
+      "suspension",
+      "pneumatiques"
+    ],
+    "average_rating": 3.6,
+    "is_active": true
+  },
+  {
+    "garage_id": "GAR025",
+    "name": "Expert Auto 25",
+    "city": "Gafsa",
+    "specialities": [
+      "moteur",
+      "carrosserie",
+      "electronique"
+    ],
+    "average_rating": 3.3,
+    "is_active": true
+  }
+]

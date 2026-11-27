@@ -1,0 +1,13 @@
+﻿center_id,name,city,address,phone,is_active
+CTR001,Auto Test Tunis Centre,Ben Arous,36 Avenue Habib Bourguiba,+216 71 132 928,True
+CTR002,Visite Technique Ariana,Sfax,85 Avenue du 14 Janvier,+216 79 884 116,True
+CTR003,Centre Contrôle Sfax,Monastir,31 Avenue Habib Bourguiba,+216 71 203 708,True
+CTR004,Auto Sécurité Sousse,Bizerte,5 Avenue du 14 Janvier,+216 79 788 820,True
+CTR005,Centre Technique Ben Arous,Kairouan,112 Avenue de la République,+216 73 858 145,True
+CTR006,Visite Technique Nabeul,Médenine,52 Avenue du 14 Janvier,+216 73 652 322,True
+CTR007,Contrôle Monastir,Tataouine,97 Avenue de la République,+216 72 615 396,True
+CTR008,Auto Test Bizerte,Ariana,30 Avenue de l Environnement,+216 79 712 891,True
+CTR009,Centre Technique Gabès,Manouba,87 Avenue de l Environnement,+216 73 409 997,True
+CTR010,Visite Technique Kairouan,Sousse,19 Avenue Habib Bourguiba,+216 76 407 381,True
+CTR011,Contrôle Mahdia,Nabeul,8 Avenue Habib Bourguiba,+216 76 669 607,True
+CTR012,Auto Sécurité Manouba,Gabès,7 Avenue de l Environnement,+216 76 904 637,True

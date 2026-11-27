@@ -1,0 +1,24 @@
+{
+  "project": "CarCheck - Visites techniques automobiles",
+  "generated_at": "2026-11-27T12:00:00",
+  "synthetic_data": true,
+  "note": "Toutes les donnees de ce pack sont synthetiques et destinees aux tests/TP. Les seuils de controle sont pedagogiques et ne representent pas une reglementation officielle tunisienne.",
+  "counts": {
+    "users": 400,
+    "cars": 1000,
+    "inspection_centers": 12,
+    "garages": 25,
+    "appointments": 1100,
+    "technical_visits": 2983,
+    "defects": 2817,
+    "repairs": 1728,
+    "vehicle_telemetry_logs": 28800,
+    "car_images": 9,
+    "visual_findings": 6
+  },
+  "image_data": {
+    "included_image_files": 9,
+    "image_source": "AI-generated synthetic demonstration images",
+    "note": "Images incluses pour tester l’affichage, le stockage de métadonnées et les liens entre voiture/visite/photo. Elles ne constituent pas un dataset photographique réel annoté pour entraîner un modèle de vision."
+  }
+}
